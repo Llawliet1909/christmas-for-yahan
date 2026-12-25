@@ -6,8 +6,8 @@
     <title>To 雅涵ini · Merry Christmas</title>
     <meta name="description" content="一棵只属于雅涵ini的粉白冰雪圣诞树 — From mjy" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23160a24'/%3E%3Cpath d='M32 10 L44 30 L38 30 L48 48 L16 48 L26 30 L20 30 Z' fill='%23ff85c0'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%23ffffff'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-Yq5jMA-C.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-khxizA62.css">
+    <script type="module" crossorigin src="./assets/index-UJVqlTb9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D_bVPitM.css">
   </head>
   <body>
     <div id="app">
@@ -87,14 +87,6 @@
 
       <!-- Act 2: Bottom Glassmorphic Control Bar -->
       <nav class="act2-bar glass-panel hidden" id="act2-bar" aria-label="互动控制栏">
-        <button class="ctrl-btn" id="btn-scatter" data-active="false">
-          <span class="ctrl-ico">🪶</span>
-          <span class="ctrl-txt">散成羽毛</span>
-        </button>
-        <button class="ctrl-btn active" id="btn-gather" data-active="true">
-          <span class="ctrl-ico">🎄</span>
-          <span class="ctrl-txt">聚成圣诞树</span>
-        </button>
         <button class="ctrl-btn" id="btn-ribbon">
           <span class="ctrl-ico">🎀</span>
           <span class="ctrl-txt">光带爱心</span>
@@ -116,6 +108,11 @@
           <span class="ctrl-txt" id="gesture-btn-txt">开启手势</span>
         </button>
       </nav>
+
+      <div class="corner-controls hidden" id="corner-controls" aria-label="羽毛散开与聚焦">
+        <button class="corner-btn" id="btn-corner-scatter" type="button">🪶 散开</button>
+        <button class="corner-btn active" id="btn-corner-focus" type="button">🎄 聚焦</button>
+      </div>
 
       <!-- Webcam Hand Gesture Preview (Bottom-Left) -->
       <div class="camera-widget glass-panel hidden" id="camera-widget">
