@@ -6,8 +6,8 @@
     <title>To 雅涵ini · Merry Christmas</title>
     <meta name="description" content="一棵只属于雅涵ini的粉白冰雪圣诞树 — From mjy" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23160a24'/%3E%3Cpath d='M32 10 L44 30 L38 30 L48 48 L16 48 L26 30 L20 30 Z' fill='%23ff85c0'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%23ffffff'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-Yu4v4nHM.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DTGhT2Ln.css">
+    <script type="module" crossorigin src="./assets/index-CQBWJphC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BGjgsoBI.css">
   </head>
   <body>
     <div id="app">
@@ -35,8 +35,20 @@
             <span id="mute-icon">🎵</span>
             <span class="pill-label" id="mute-label">🎵 背景音乐</span>
           </button>
+          <button class="icon-pill" id="btn-song" type="button" title="在页面里听心动一半" aria-label="心动一半" aria-expanded="false">
+            <span class="pill-label">🎵 心动一半</span>
+          </button>
+          <button class="icon-pill hidden" id="btn-exit" title="退出并收下贺卡" aria-label="退出">
+            <span>✕</span>
+            <span class="pill-label">退出</span>
+          </button>
         </div>
       </header>
+
+      <div class="song-popover glass-panel hidden" id="song-popover" role="dialog" aria-label="网易云音乐 心动一半">
+        <button class="song-popover-close" id="btn-close-song" type="button" aria-label="关闭播放器">×</button>
+        <iframe id="song-frame" title="网易云音乐 心动一半 Gareth.T" width="310" height="86" frameborder="0" allow="autoplay" loading="lazy"></iframe>
+      </div>
 
       <!-- Act 1: Hint Banner -->
       <div class="act1-hint hidden" id="act1-hint">
@@ -102,10 +114,6 @@
           <span class="ctrl-ico">🖐️</span>
           <span class="ctrl-txt" id="gesture-btn-txt">开启手势</span>
         </button>
-        <button class="ctrl-btn ctrl-keepsake" id="btn-keepsake">
-          <span class="ctrl-ico">🎁</span>
-          <span class="ctrl-txt">生成专属贺卡</span>
-        </button>
       </nav>
 
       <!-- Webcam Hand Gesture Preview (Bottom-Left) -->
@@ -166,15 +174,16 @@
         <div class="keepsake-modal glass-panel" id="keepsake-modal">
           <button class="modal-close" id="btn-close-keepsake">✕</button>
           <div class="keepsake-header">
-            <div class="keepsake-title">🎁 专属圣诞贺卡已生成</div>
-            <div class="keepsake-sub">定格你亲手装扮的粉白冰雪圣诞树</div>
+            <div class="keepsake-title">收下这份圣诞纪念</div>
+            <div class="keepsake-sub">长按或点击保存贺卡</div>
           </div>
           <div class="keepsake-preview-wrap">
             <img id="keepsake-preview-img" alt="To 雅涵ini 专属圣诞贺卡" />
           </div>
           <div class="keepsake-actions">
             <button class="btn-primary glow-pulse" id="btn-download-keepsake">💾 保存专属贺卡</button>
-            <div class="keepsake-mobile-hint">📱 手机端也可长按上方图片直接保存到相册</div>
+            <button class="btn-secondary" id="btn-keep-playing">返回继续看树</button>
+            <div class="keepsake-mobile-hint">长按或点击保存贺卡</div>
           </div>
         </div>
       </div>
