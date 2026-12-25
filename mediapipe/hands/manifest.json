@@ -1,0 +1,60 @@
+{
+ "hands.binarypb": {
+  "size": 550,
+  "chunks": [
+   "hands.binarypb.00.b64"
+  ]
+ },
+ "hand_landmark_lite.tflite": {
+  "size": 2071408,
+  "chunks": [
+   "hand_landmark_lite.tflite.00.b64",
+   "hand_landmark_lite.tflite.01.b64",
+   "hand_landmark_lite.tflite.02.b64",
+   "hand_landmark_lite.tflite.03.b64"
+  ]
+ },
+ "hands_solution_packed_assets.data": {
+  "size": 4326731,
+  "chunks": [
+   "hands_solution_packed_assets.data.00.b64",
+   "hands_solution_packed_assets.data.01.b64",
+   "hands_solution_packed_assets.data.02.b64",
+   "hands_solution_packed_assets.data.03.b64",
+   "hands_solution_packed_assets.data.04.b64",
+   "hands_solution_packed_assets.data.05.b64",
+   "hands_solution_packed_assets.data.06.b64",
+   "hands_solution_packed_assets.data.07.b64"
+  ]
+ },
+ "hands_solution_simd_wasm_bin.wasm": {
+  "size": 6026259,
+  "chunks": [
+   "hands_solution_simd_wasm_bin.wasm.00.b64",
+   "hands_solution_simd_wasm_bin.wasm.01.b64",
+   "hands_solution_simd_wasm_bin.wasm.02.b64",
+   "hands_solution_simd_wasm_bin.wasm.03.b64",
+   "hands_solution_simd_wasm_bin.wasm.04.b64",
+   "hands_solution_simd_wasm_bin.wasm.05.b64",
+   "hands_solution_simd_wasm_bin.wasm.06.b64",
+   "hands_solution_simd_wasm_bin.wasm.07.b64",
+   "hands_solution_simd_wasm_bin.wasm.08.b64",
+   "hands_solution_simd_wasm_bin.wasm.09.b64"
+  ]
+ },
+ "hands_solution_wasm_bin.wasm": {
+  "size": 5917209,
+  "chunks": [
+   "hands_solution_wasm_bin.wasm.00.b64",
+   "hands_solution_wasm_bin.wasm.01.b64",
+   "hands_solution_wasm_bin.wasm.02.b64",
+   "hands_solution_wasm_bin.wasm.03.b64",
+   "hands_solution_wasm_bin.wasm.04.b64",
+   "hands_solution_wasm_bin.wasm.05.b64",
+   "hands_solution_wasm_bin.wasm.06.b64",
+   "hands_solution_wasm_bin.wasm.07.b64",
+   "hands_solution_wasm_bin.wasm.08.b64",
+   "hands_solution_wasm_bin.wasm.09.b64"
+  ]
+ }
+}
